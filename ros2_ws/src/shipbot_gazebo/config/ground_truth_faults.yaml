@@ -1,0 +1,38 @@
+---
+# Default simulated faults (seed 42)
+# Used by world generator and integration tests only, never by perception
+# World-frame coordinates computed from layout.yaml machine poses
+
+faults:
+  - machine_id: pump_2
+    type: LEAK
+    geometry:
+      puddle_radius: 0.55
+      puddle_height: 0.01
+      world_x: -2.0
+      world_y: -3.1
+      world_z: 0.005
+      diffuse_color: [0.05, 0.85, 0.15]
+      emissive_color: [0.02, 0.4, 0.05]
+
+  - machine_id: compressor_1
+    type: LEAK
+    geometry:
+      puddle_radius: 0.4
+      puddle_height: 0.01
+      world_x: -10.3
+      world_y: 5.1
+      world_z: 0.005
+      diffuse_color: [0.05, 0.85, 0.15]
+      emissive_color: [0.02, 0.4, 0.05]
+
+  - machine_id: main_engine_1
+    type: HOT_ZONE
+    geometry:
+      panel_size_x: 0.6
+      panel_size_y: 0.6
+      panel_size_z: 0.05
+      world_x: -6.0
+      world_y: 2.0
+      world_z: 0.8
+      emissive_color: [1.0, 0.35, 0.0]

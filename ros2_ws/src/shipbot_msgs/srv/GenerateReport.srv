@@ -1,0 +1,6 @@
+string report_title
+---
+bool success
+string report_path
+string json_path
+string message

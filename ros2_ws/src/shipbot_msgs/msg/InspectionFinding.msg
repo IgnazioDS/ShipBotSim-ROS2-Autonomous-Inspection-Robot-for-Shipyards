@@ -1,0 +1,9 @@
+std_msgs/Header header
+string finding_id
+string machine_id
+string waypoint_id
+string finding_type
+float32 severity
+float32 confidence
+geometry_msgs/Point position
+string description

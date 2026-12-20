@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>shipbot_navigation</name>
+  <version>0.0.1</version>
+  <description>Nav2 stack configuration and localization/navigation launch for ShipBot.</description>
+  <maintainer email="ignaziodesantisofficial@gmail.com">Ignazio De Santis</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <depend>nav2_bringup</depend>
+  <depend>nav2_amcl</depend>
+  <depend>nav2_planner</depend>
+  <depend>nav2_controller</depend>
+  <depend>nav2_behaviors</depend>
+  <depend>nav2_waypoint_follower</depend>
+  <depend>nav2_util</depend>
+  <depend>rclpy</depend>
+
+  <test_depend>pytest</test_depend>
+  <test_depend>PyYAML</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

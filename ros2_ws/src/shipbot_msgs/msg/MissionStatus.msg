@@ -1,0 +1,6 @@
+std_msgs/Header header
+string state
+string current_waypoint_id
+uint32 waypoints_completed
+uint32 waypoints_total
+uint32 findings_count

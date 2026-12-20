@@ -1,0 +1,94 @@
+---
+# Engine room layout contract
+# Single source of truth for room bounds, machines, and robot start pose
+# These values MUST match ARCHITECTURE.md §7 exactly
+
+room:
+  x_min: -12.0
+  x_max: 12.0
+  y_min: -8.0
+  y_max: 8.0
+  wall_thickness: 0.2
+  height: 2.5
+
+robot_start:
+  x: -10.0
+  y: -6.5
+  yaw: 0.0
+
+machines:
+  - id: main_engine_1
+    shape: box
+    x: -6.0
+    y: 3.0
+    size_x: 4.0
+    size_y: 2.0
+    size_z: 1.5
+    display_color: [0.5, 0.5, 0.5]
+    name: "Main Engine 1"
+
+  - id: main_engine_2
+    shape: box
+    x: 6.0
+    y: 3.0
+    size_x: 4.0
+    size_y: 2.0
+    size_z: 1.5
+    display_color: [0.5, 0.5, 0.5]
+    name: "Main Engine 2"
+
+  - id: pump_1
+    shape: cylinder
+    x: -8.0
+    y: -4.0
+    radius: 0.45
+    height: 1.2
+    display_color: [0.4, 0.4, 0.6]
+    name: "Pump 1"
+
+  - id: pump_2
+    shape: cylinder
+    x: -2.0
+    y: -4.0
+    radius: 0.45
+    height: 1.2
+    display_color: [0.4, 0.4, 0.6]
+    name: "Pump 2"
+
+  - id: pump_3
+    shape: cylinder
+    x: 4.0
+    y: -4.0
+    radius: 0.45
+    height: 1.2
+    display_color: [0.4, 0.4, 0.6]
+    name: "Pump 3"
+
+  - id: generator_1
+    shape: box
+    x: 0.0
+    y: 6.0
+    size_x: 2.0
+    size_y: 1.2
+    size_z: 1.2
+    display_color: [0.6, 0.4, 0.2]
+    name: "Generator 1"
+
+  - id: fuel_tank_1
+    shape: cylinder
+    x: 10.0
+    y: -5.0
+    radius: 1.2
+    height: 2.0
+    display_color: [0.3, 0.3, 0.3]
+    name: "Fuel Tank 1"
+
+  - id: compressor_1
+    shape: box
+    x: -10.3
+    y: 6.0
+    size_x: 1.5
+    size_y: 1.0
+    size_z: 1.0
+    display_color: [0.5, 0.5, 0.5]
+    name: "Compressor 1"
